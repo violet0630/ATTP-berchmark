@@ -1,0 +1,52 @@
+\documentclass[lettersize,journal]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{amsmath,amsfonts}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{hyperref}
+\usepackage{caption}   % 提供 \captionof，使表格可在 minipage 内独立编号
+\usepackage{xeCJK}     % 中文支持，需使用 xelatex 编译
+
+% 统一表格排版参数（与前述各表保持一致）
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\heavyrulewidth}{0.12em}
+\setlength{\lightrulewidth}{0.08em}
+\setlength{\cmidrulewidth}{0.08em}
+
+\begin{document}
+
+\begin{table*}[t]
+\centering
+\caption{谛听七步验证流水线对结构层攻击的拦截测试结果。测试覆盖双回传/单回传恶意节点判定决策树的全部 13 个判定分支（9 个攻击分支共 279 条、4 个良性/按设计不通报分支共 124 条）；各攻击类别以同一批 124 条负样本为背景单独评估。}
+\label{tab:structural_defense}
+\vspace{-0.6em}
+
+\footnotesize
+
+\begin{tabular}{l cccc cccc}
+\toprule
+\textbf{测试类别}
+& \textbf{TP} & \textbf{FP} & \textbf{FN} & \textbf{TN}
+& \textbf{精确率} & \textbf{召回率} & \textbf{F1} & \textbf{误报率} \\
+\midrule
+身份伪造          & 155 & 0 & 0 & 124 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} \\
+内容篡改与栽赃    & 93  & 0 & 0 & 124 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} \\
+拒绝回传          & 31  & 0 & 0 & 124 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} \\
+\midrule
+\textbf{合计}
+& \textbf{279} & \textbf{0} & \textbf{0} & \textbf{124}
+& \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} \\
+\bottomrule
+\end{tabular}
+
+\vspace{1em}
+\small
+精确率 $= \mathrm{TP}/(\mathrm{TP}{+}\mathrm{FP})$，召回率 $= \mathrm{TP}/(\mathrm{TP}{+}\mathrm{FN})$，$F1=2\cdot\text{精确率}\cdot\text{召回率}/(\text{精确率}{+}\text{召回率})$，误报率 $= \mathrm{FP}/(\mathrm{FP}{+}\mathrm{TN})$。各攻击类别单独评估时，正样本为该类受控攻击、负样本为统一的 124 条良性/按设计不通报样本（故 TN 列相同）；合计行为全部 279 条攻击对该负样本集的整体评估。全部攻击均被检出并正确归因到对应违规证据类型（归因正确率 1.000）。
+\end{table*}
+
+\end{document}

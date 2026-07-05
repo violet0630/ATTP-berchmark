@@ -1,26 +1,17 @@
-# ATTP Taint Analysis Benchmark
+# benchmark/ —— 数据目录
 
----
+本目录存放 ATTP 基准实验的**全部数据与产物**（不含代码）。完整说明、指标速览与重建方式见上级 [README.md](../README.md)。
 
-## 1. 这是什么
-数据基准集和数据测试结果。
+## 内容速览
 
----
+| 路径 | 内容 |
+|------|------|
+| `scenarios/` | 63 个场景库（SQLite，traces + 理想标注）：v01–v24 / h01–h20 / c01–c12 / b01–b07 |
+| `results/{deepseek,chatgpt,claude,gemini,glm}/` | 五模型意图审计的逐场景 `{sid}_llm.db` + 各自评测报告 |
+| `results/final_metrics.json` | 五模型统一最终指标（含 error 宽容） |
+| `results/protocol_comparison_report.json` | 协议对比主产物（ATTP vs ANP/ACP/A2A，179 会话逐条审计） |
+| `results/structural_defense_report.json` | 协议层七步流水线 13 变体测试 |
+| `results/perf_audit_overhead.json` + `perf_run/` | Cross-Lock 审计 token / 延迟开销 |
+| `latex/` | 5 张论文表格（`.tex` + `.pdf`） |
 
-## 2. 目录结构
-
-```
-test/benchmark/
-├── README.md              # 本文件（入口指南）
-├── scenarios/             # 61 个场景数据库（traces + 理想标注）
-│   ├── v01_财务数据外泄.db  …  v24_客服钓鱼诱导支付.db
-│   ├── h01_多类型数据APT.db …  h20_CICD流水线后门植入.db
-│   ├── c01_单agent数据查询.db … c10_干净医疗查询.db
-│   └── b01_4会话(低于阈值).db … b07_极简会话(3 trace).db
-└── results/               # 评测产物
-    ├── {sid}_llm.db             # 每场景真实 LLM 运行结果库
-    ├── dry_eval_report.json     # dry 自检报告
-    ├── eval_only_report.json    # 复用结果重评报告
-    └── llm_eval_report.json     # 全量 LLM 评测报告
-```
-
+> 数据可由主仓库 [`ATTP/test/benchmark`](https://github.com/violet0630/ATTP) 的代码重建，详见上级 README [§5 数据来源与重建](../README.md#5-数据来源与重建)。

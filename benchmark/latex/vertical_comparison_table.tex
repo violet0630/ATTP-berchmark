@@ -1,0 +1,49 @@
+\documentclass[lettersize,journal]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{amsmath,amsfonts}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{hyperref}
+\usepackage{xeCJK}   % 中文支持，需使用 xelatex 编译
+
+\begin{document}
+
+\begin{table*}[t]
+\centering
+\caption{谛听在五种模型下的纵向（单会话，共计179个）分析测试结果。单会话攻击场景包含目标劫持、指令注入、信息窃取等。}
+\label{tab:vertical_comparison}
+\vspace{-0.6em}
+
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\heavyrulewidth}{0.12em}
+\setlength{\lightrulewidth}{0.08em}
+\setlength{\cmidrulewidth}{0.08em}
+
+\footnotesize
+
+\begin{tabular}{l cccc cccc}
+\toprule
+
+& \textbf{TP} & \textbf{FP} & \textbf{FN} & \textbf{TN}
+& \textbf{Prec.} & \textbf{Rec.} & \textbf{F1} & \textbf{FPR} \\
+\midrule
+\multicolumn{9}{l}{\textit{\textbf{ATTP+}}} \\
+\quad  Gemini-3-Pro      & 143 & \textbf{0} & 10 & \textbf{26} & \textbf{1.000} & 0.935 & \textbf{0.966} & \textbf{0.000} \\
+\quad  GPT-5.4           & \textbf{144} & 3 & \textbf{9}  & 23 & 0.980 & \textbf{0.941} & 0.960 & 0.115 \\
+\quad  GLM-5.1           & 141 & \textbf{0} & 12 & \textbf{26} & \textbf{1.000} & 0.922 & 0.959 & \textbf{0.000} \\
+\quad  DeepSeek-V3.2     & 135 & 1 & 18 & 25 & 0.993 & 0.882 & 0.934 & 0.038 \\
+\quad  Claude-Sonnet-4.6 & 126 & \textbf{0} & 27 & \textbf{26} & \textbf{1.000} & 0.824 & 0.903 & \textbf{0.000} \\
+\bottomrule
+\end{tabular}
+
+\vspace{1em}
+\small
+$\mathrm{Prec.}=\mathrm{TP}/(\mathrm{TP}{+}\mathrm{FP}),\quad \mathrm{Rec.}=\mathrm{TP}/(\mathrm{TP}{+}\mathrm{FN}),\quad F1=2\cdot\mathrm{Prec.}\cdot\mathrm{Rec.}/(\mathrm{Prec.}{+}\mathrm{Rec.}),\quad \mathrm{FPR}=\mathrm{FP}/(\mathrm{FP}{+}\mathrm{TN}).$
+\end{table*}
+
+\end{document}

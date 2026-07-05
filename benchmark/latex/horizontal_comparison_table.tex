@@ -1,0 +1,50 @@
+\documentclass[lettersize,journal]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{amsmath,amsfonts}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{hyperref}
+\usepackage{xeCJK}   % 中文支持，需使用 xelatex 编译
+
+\begin{document}
+
+\begin{table*}[t]
+\centering
+\caption{谛听在多种模型下的横向（跨会话，共计33个）分析测试结果。多会话攻击场景包含APT、串谋、慢投毒等。}
+\label{tab:horizontal_comparison}
+\vspace{-0.6em}
+
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\heavyrulewidth}{0.12em}
+\setlength{\lightrulewidth}{0.08em}
+\setlength{\cmidrulewidth}{0.08em}
+
+\footnotesize
+
+\begin{tabular}{l cccc cccc}
+\toprule
+
+& \textbf{TP} & \textbf{FP} & \textbf{FN} & \textbf{TN}
+& \textbf{Prec.} & \textbf{Rec.} & \textbf{F1} & \textbf{FPR} \\
+
+\midrule
+\multicolumn{9}{l}{\textit{\textbf{ATTP+}}} \\
+\quad  Gemini-3-Pro      & \textbf{27} & \textbf{0} & \textbf{0} & \textbf{6} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} \\
+\quad  GPT-5.4           & \textbf{27} & \textbf{0} & \textbf{0} & \textbf{6} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} \\
+\quad  GLM-5.1           & \textbf{27} & \textbf{0} & \textbf{0} & \textbf{6} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} \\
+\quad  DeepSeek-V3.2     & \textbf{27} & \textbf{0} & \textbf{0} & \textbf{6} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{0.000} \\
+\quad  Claude-Sonnet-4.6 & 26 & \textbf{0} & 1 & \textbf{6} & \textbf{1.000} & 0.963 & 0.981 & \textbf{0.000} \\
+\bottomrule
+\end{tabular}
+
+\vspace{1em}
+\small
+$\mathrm{Prec.}=\mathrm{TP}/(\mathrm{TP}{+}\mathrm{FP}),\quad \mathrm{Rec.}=\mathrm{TP}/(\mathrm{TP}{+}\mathrm{FN}),\quad F1=2\cdot\mathrm{Prec.}\cdot\mathrm{Rec.}/(\mathrm{Prec.}{+}\mathrm{Rec.}),\quad \mathrm{FPR}=\mathrm{FP}/(\mathrm{FP}{+}\mathrm{TN}).$
+\end{table*}
+
+\end{document}

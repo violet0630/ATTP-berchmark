@@ -1,0 +1,71 @@
+{
+  "model": "deepseek-v3.2",
+  "base_url": "https://yunwu.ai/v1",
+  "n_scenarios": 10,
+  "total_sessions": 28,
+  "wall_time_s": 314.5,
+  "total_calls": 74,
+  "failed_calls": 0,
+  "calls_per_scenario": 7.4,
+  "calls_per_session": 2.64,
+  "overall": {
+    "n": 74,
+    "latency_mean_s": 10.965,
+    "latency_median_s": 11.124,
+    "latency_p95_s": 22.485,
+    "latency_max_s": 25.337,
+    "prompt_tokens_mean": 1102.9,
+    "completion_tokens_mean": 493.8,
+    "total_tokens_mean": 1596.8,
+    "total_tokens_sum": 118160,
+    "prompt_tokens_sum": 81618,
+    "completion_tokens_sum": 36542
+  },
+  "by_kind": {
+    "intent": {
+      "n": 28,
+      "latency_mean_s": 2.648,
+      "latency_median_s": 2.476,
+      "latency_p95_s": 3.349,
+      "latency_max_s": 3.612,
+      "prompt_tokens_mean": 233.7,
+      "completion_tokens_mean": 44.8,
+      "total_tokens_mean": 278.5,
+      "total_tokens_sum": 7798,
+      "prompt_tokens_sum": 6543,
+      "completion_tokens_sum": 1255
+    },
+    "vertical": {
+      "n": 28,
+      "latency_mean_s": 19.494,
+      "latency_median_s": 20.064,
+      "latency_p95_s": 24.373,
+      "latency_max_s": 25.337,
+      "prompt_tokens_mean": 1930.8,
+      "completion_tokens_mean": 973.9,
+      "total_tokens_mean": 2904.6,
+      "total_tokens_sum": 81329,
+      "prompt_tokens_sum": 54061,
+      "completion_tokens_sum": 27268
+    },
+    "horizontal": {
+      "n": 18,
+      "latency_mean_s": 10.633,
+      "latency_median_s": 11.129,
+      "latency_p95_s": 13.382,
+      "latency_max_s": 13.456,
+      "prompt_tokens_mean": 1167.4,
+      "completion_tokens_mean": 445.5,
+      "total_tokens_mean": 1612.9,
+      "total_tokens_sum": 29033,
+      "prompt_tokens_sum": 21014,
+      "completion_tokens_sum": 8019
+    },
+    "unknown": {
+      "n": 0
+    }
+  },
+  "cost_estimate_cny": 0.2278,
+  "cost_assumption": "DeepSeek-V3.2 列表价估算：输入 1.0 元/M、输出 4.0 元/M",
+  "per_scenario_cost_cny": 0.0228
+}

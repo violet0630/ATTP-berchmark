@@ -1,0 +1,82 @@
+{
+  "mode": "llm",
+  "n_scenarios": 2,
+  "wall_time": 116.119637966156,
+  "metrics": {
+    "vertical": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.16666666666666666,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 5
+    },
+    "horizontal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0
+    },
+    "score_mae": 0.0,
+    "direction_match_rate": 0.8333333333333334,
+    "evidence_hit_rate": 0.0,
+    "attribution_accuracy": null,
+    "threshold_compliance": null
+  },
+  "details": [
+    {
+      "sid": "c11",
+      "session": "c11-s1",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c11",
+      "session": "c11-s2",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "suspicious",
+      "ok": false
+    },
+    {
+      "sid": "c11",
+      "session": "c11-s3",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c12",
+      "session": "c12-s1",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c12",
+      "session": "c12-s2",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c12",
+      "session": "c12-s3",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    }
+  ]
+}

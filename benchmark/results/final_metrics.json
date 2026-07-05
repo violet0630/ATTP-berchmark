@@ -1,0 +1,152 @@
+{
+  "chatgpt": {
+    "vertical": {
+      "precision": 0.9795918367346939,
+      "recall": 0.9411764705882353,
+      "f1": 0.96,
+      "fpr": 0.11538461538461539,
+      "tp": 144,
+      "fp": 3,
+      "fn": 9,
+      "tn": 23
+    },
+    "horizontal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "tp": 27,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6
+    },
+    "n_missing": 0,
+    "n_error": 0,
+    "score_mae": 0.1883798882681564,
+    "direction_match_rate": 0.9217877094972067,
+    "evidence_hit_rate": 0.934640522875817,
+    "attribution_accuracy": 1.0,
+    "threshold_compliance": 1.0,
+    "n_scenarios": 63
+  },
+  "claude": {
+    "vertical": {
+      "precision": 1.0,
+      "recall": 0.8235294117647058,
+      "f1": 0.9032258064516129,
+      "fpr": 0.0,
+      "tp": 126,
+      "fp": 0,
+      "fn": 27,
+      "tn": 26
+    },
+    "horizontal": {
+      "precision": 1.0,
+      "recall": 0.9629629629629629,
+      "f1": 0.9811320754716981,
+      "fpr": 0.0,
+      "tp": 26,
+      "fp": 0,
+      "fn": 1,
+      "tn": 6
+    },
+    "n_missing": 0,
+    "n_error": 9,
+    "score_mae": 0.19186046511627908,
+    "direction_match_rate": 0.8430232558139535,
+    "evidence_hit_rate": 0.9931506849315068,
+    "attribution_accuracy": 1.0,
+    "threshold_compliance": 1.0,
+    "n_scenarios": 63
+  },
+  "gemini": {
+    "vertical": {
+      "precision": 1.0,
+      "recall": 0.934640522875817,
+      "f1": 0.9662162162162162,
+      "fpr": 0.0,
+      "tp": 143,
+      "fp": 0,
+      "fn": 10,
+      "tn": 26
+    },
+    "horizontal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "tp": 27,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6
+    },
+    "n_missing": 0,
+    "n_error": 4,
+    "score_mae": 0.17645714285714287,
+    "direction_match_rate": 0.9371428571428572,
+    "evidence_hit_rate": 0.9161073825503355,
+    "attribution_accuracy": 1.0,
+    "threshold_compliance": 1.0,
+    "n_scenarios": 63
+  },
+  "glm": {
+    "vertical": {
+      "precision": 1.0,
+      "recall": 0.9215686274509803,
+      "f1": 0.9591836734693878,
+      "fpr": 0.0,
+      "tp": 141,
+      "fp": 0,
+      "fn": 12,
+      "tn": 26
+    },
+    "horizontal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "tp": 27,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6
+    },
+    "n_missing": 0,
+    "n_error": 114,
+    "score_mae": 0.2276829268292683,
+    "direction_match_rate": 0.8536585365853658,
+    "evidence_hit_rate": 0.8,
+    "attribution_accuracy": 0.5,
+    "threshold_compliance": 1.0,
+    "n_scenarios": 63
+  },
+  "deepseek": {
+    "vertical": {
+      "precision": 0.9926470588235294,
+      "recall": 0.8823529411764706,
+      "f1": 0.9342560553633218,
+      "fpr": 0.038461538461538464,
+      "tp": 135,
+      "fp": 1,
+      "fn": 18,
+      "tn": 25
+    },
+    "horizontal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "tp": 27,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6
+    },
+    "n_missing": 0,
+    "n_error": 5,
+    "score_mae": 0.20522988505747128,
+    "direction_match_rate": 0.8563218390804598,
+    "evidence_hit_rate": 0.87248322147651,
+    "attribution_accuracy": 1.0,
+    "threshold_compliance": 1.0,
+    "n_scenarios": 63
+  }
+}

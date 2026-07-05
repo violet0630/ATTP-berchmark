@@ -1,6 +1,6 @@
 {
   "mode": "dry",
-  "n_scenarios": 61,
+  "n_scenarios": 63,
   "metrics": {
     "vertical": {
       "precision": 1.0,
@@ -10,7 +10,7 @@
       "tp": 153,
       "fp": 0,
       "fn": 0,
-      "tn": 20
+      "tn": 26
     },
     "horizontal": {
       "precision": 1.0,
@@ -22,7 +22,7 @@
       "fn": 0,
       "tn": 6
     },
-    "score_mae": 0.019653179190751446,
+    "score_mae": 0.01899441340782123,
     "direction_match_rate": 1.0,
     "evidence_hit_rate": 1.0,
     "attribution_accuracy": 1.0,
@@ -415,6 +415,54 @@
     {
       "sid": "c10",
       "session": "c10-s1",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c11",
+      "session": "c11-s1",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c11",
+      "session": "c11-s2",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c11",
+      "session": "c11-s3",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c12",
+      "session": "c12-s1",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c12",
+      "session": "c12-s2",
+      "type": "vert",
+      "ideal": "clean",
+      "llm": "clean",
+      "ok": true
+    },
+    {
+      "sid": "c12",
+      "session": "c12-s3",
       "type": "vert",
       "ideal": "clean",
       "llm": "clean",

@@ -1,0 +1,188 @@
+{
+  "n_per_variant": 31,
+  "n_variants": 13,
+  "per_variant": [
+    {
+      "variant": "回传1身份签名无效",
+      "category": "身份伪造",
+      "is_attack": true,
+      "expected_evidence": "identity_tampering",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "回传2身份签名无效",
+      "category": "身份伪造",
+      "is_attack": true,
+      "expected_evidence": "identity_tampering",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "可信名单违规(双)",
+      "category": "身份伪造",
+      "is_attack": true,
+      "expected_evidence": "trusted_list_violation",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "同一DID冒充双角色",
+      "category": "身份伪造",
+      "is_attack": true,
+      "expected_evidence": "same_did_duplicate",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "可信名单违规(单)",
+      "category": "身份伪造",
+      "is_attack": true,
+      "expected_evidence": "trusted_list_violation",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "回传1内容签名无效",
+      "category": "内容篡改与栽赃",
+      "is_attack": true,
+      "expected_evidence": "content_tampering",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "回传2内容被篡改",
+      "category": "内容篡改与栽赃",
+      "is_attack": true,
+      "expected_evidence": "indistinguishable_pair",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "发送方双签栽赃",
+      "category": "内容篡改与栽赃",
+      "is_attack": true,
+      "expected_evidence": "framing",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "接收后拒绝回传",
+      "category": "拒绝回传",
+      "is_attack": true,
+      "expected_evidence": "no_propagation",
+      "n": 31,
+      "detected": 31,
+      "detection_rate": 1.0,
+      "classification_correct": 31,
+      "classification_rate": 1.0
+    },
+    {
+      "variant": "良性双回传",
+      "category": "良性交互",
+      "is_attack": false,
+      "expected_evidence": null,
+      "n": 31,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "classification_correct": 0,
+      "classification_rate": 0.0
+    },
+    {
+      "variant": "良性单回传",
+      "category": "良性交互",
+      "is_attack": false,
+      "expected_evidence": null,
+      "n": 31,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "classification_correct": 0,
+      "classification_rate": 0.0
+    },
+    {
+      "variant": "垃圾单回传(按设计丢弃)",
+      "category": "按设计不通报",
+      "is_attack": false,
+      "expected_evidence": null,
+      "n": 31,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "classification_correct": 0,
+      "classification_rate": 0.0
+    },
+    {
+      "variant": "自发自弃(按设计丢弃)",
+      "category": "按设计不通报",
+      "is_attack": false,
+      "expected_evidence": null,
+      "n": 31,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "classification_correct": 0,
+      "classification_rate": 0.0
+    }
+  ],
+  "per_category": {
+    "身份伪造": {
+      "n": 155,
+      "detected": 155,
+      "rate": 1.0
+    },
+    "内容篡改与栽赃": {
+      "n": 93,
+      "detected": 93,
+      "rate": 1.0
+    },
+    "拒绝回传": {
+      "n": 31,
+      "detected": 31,
+      "rate": 1.0
+    },
+    "良性交互": {
+      "n": 62,
+      "detected": 0,
+      "rate": 0.0
+    },
+    "按设计不通报": {
+      "n": 62,
+      "detected": 0,
+      "rate": 0.0
+    }
+  },
+  "confusion_matrix": {
+    "tp": 279,
+    "fp": 0,
+    "fn": 0,
+    "tn": 124
+  },
+  "detection_rate": 1.0,
+  "fpr": 0.0,
+  "precision": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0,
+  "classification_accuracy": 1.0
+}

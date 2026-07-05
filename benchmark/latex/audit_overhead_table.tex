@@ -1,0 +1,56 @@
+\documentclass[lettersize,journal]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{amsmath,amsfonts}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{hyperref}
+\usepackage{caption}   % 提供 \captionof，使表格可在 minipage 内独立编号
+\usepackage{xeCJK}     % 中文支持，需使用 xelatex 编译
+
+% 统一表格排版参数（与前述三表保持一致）
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\heavyrulewidth}{0.12em}
+\setlength{\lightrulewidth}{0.08em}
+\setlength{\cmidrulewidth}{0.08em}
+
+\begin{document}
+
+\begin{table*}[t]
+\centering
+\caption{谛听 Cross-Lock 审计引擎的大模型审计开销测试结果（10 个代表性场景，共 28 个会话；审计大模型为 DeepSeek-V3.2，共 74 次调用、0 次失败）。审计在协议节点后台异步执行，不阻塞用户会话。}
+\label{tab:audit_overhead}
+\vspace{-0.6em}
+
+\footnotesize
+
+\begin{tabular}{l c ccc cc}
+\toprule
+\multirow{2}{*}{\textbf{调用类别}} & \multirow{2}{*}{\textbf{调用次数}}
+& \multicolumn{3}{c}{\textbf{每次调用耗时 (s)}}
+& \multicolumn{2}{c}{\textbf{Token (k)}} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-7}
+& & \textbf{均值} & \textbf{中位} & \textbf{P95} & \textbf{输入} & \textbf{输出} \\
+\midrule
+无回传 & 50 & 0.000565 & 0.000613 & 0.000982 & -- & -- \\
+消息回传 & 50 & 0.0622 & 0.0641 & 0.0937 & -- & -- \\
+意图提取 & 28 & 2.6 & 2.5 & 3.3 & 0.23 & 0.04 \\
+纵向分析 & 28 & 19.5 & 20.1 & 24.4 & 1.93 & 0.97 \\
+横向分析 & 18 & 10.6 & 11.1 & 13.4 & 1.17 & 0.45 \\
+\midrule
+\textbf{平均}
+& \textbf{} & \textbf{11.0} & \textbf{11.1} & \textbf{22.5}
+& \textbf{1.10} & \textbf{0.49} \\
+\bottomrule
+\end{tabular}
+
+\vspace{1em}
+\small
+“每次调用耗时”为单次大模型审计调用的端到端推理时间，单位为秒（s）；P95 为第 95 百分位数，即 95\% 的调用在该耗时内完成，反映尾延迟。Token 用量以 k 为单位（1k = 1000 Token），“输入”“输出”为每次调用平均值。谛听为每个场景平均引入约 7.4 次调用、约 11.8k Token；其中纵向分析因需加载完整会话行为链，单次开销最大（约 2.90k Token）。按 DeepSeek-V3.2 列表价（输入 1.0 元/M、输出 4.0 元/M）估算，单场景审计成本约 0.023 元。
+\end{table*}
+
+\end{document}
