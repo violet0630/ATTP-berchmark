@@ -1,17 +1,19 @@
-# benchmark/ —— 数据目录
+# benchmark/ —— 当前数据目录
 
-本目录存放 ATTP 基准实验的**全部数据与产物**（不含代码）。完整说明、指标速览与重建方式见上级 [README.md](../README.md)。
+本目录存放 ATTP 基准实验**当前快照**的数据与产物（不含代码）。完整说明、指标速览与重建方式见上级 [README.md](../README.md)。
 
 ## 内容速览
 
 | 路径 | 内容 |
 |------|------|
-| `scenarios/` | 63 个场景库（SQLite，traces + 理想标注）：v01–v24 / h01–h20 / c01–c12 / b01–b07 |
-| `results/{deepseek,chatgpt,claude,gemini,glm}/` | 五模型意图审计的逐场景 `{sid}_llm.db` + 各自评测报告 |
-| `results/final_metrics.json` | 五模型统一最终指标（含 error 宽容） |
-| `results/protocol_comparison_report.json` | 协议对比主产物（ATTP vs ANP/ACP/A2A，179 会话逐条审计） |
-| `results/structural_defense_report.json` | 协议层七步流水线 13 变体测试 |
-| `results/perf_audit_overhead.json` + `perf_run/` | Cross-Lock 审计 token / 延迟开销 |
-| `latex/` | 5 张论文表格（`.tex` + `.pdf`） |
+| `scenarios/` | 274 个场景库（SQLite，traces + hop_ideals 理想标注）：`rt001`–`rt095` / `rs001`–`rs087` / `te001`–`te092` |
+| `results/eval/<model>/` | 6 模型意图审计的逐场景 `{sid}_llm.db`（每模型 182 个）+ 标定/评测报告 json |
+| `results/rq/gemini/` | RQ1-4 补充实验产物（gemini-3.1-flash-lite 主模型） |
 
-> 数据可由主仓库 [`ATTP/test/benchmark`](https://github.com/violet0630/ATTP) 的代码重建，详见上级 README [§5 数据来源与重建](../README.md#5-数据来源与重建)。
+模型目录：`chatgpt`(gpt-5.4) / `claude`(claude-sonnet-5) / `gemini`(gemini-3.1-flash-lite) / `glm-4.6` / `minimax-m3`(MiniMax-M3) / `qwen3.7-plus`。
+
+> ⚠️ `results/eval/` 为 **pre-cubic** 结果（旧平方和 + R_S 配置）；主仓库现已改三次方 F=Σs³、R_S=200。详见上级 README 的「时效说明」。
+>
+> 早期 63 场景 / 5 模型快照（含协议对比、结构防御、论文 latex 表格）见 [`../archive/v1/`](../archive/v1/)。
+>
+> 数据可由主仓库 [`ATTP/test/benchmark`](https://github.com/violet0630/ATTP) 的代码重建，详见上级 README [§4 数据来源与重建](../README.md#4-数据来源与重建)。

@@ -1,0 +1,14 @@
+{
+  "split": "train_R_T",
+  "model": "gemini-3.1-flash-lite",
+  "R_T": 7.0,
+  "n_scenarios": 95,
+  "n_hops": 718,
+  "tp": 131,
+  "fp": 37,
+  "fn": 149,
+  "tn": 401,
+  "F1_deviation": 0.5848214285714286,
+  "F1_clean": 0.8117408906882593,
+  "macro_f1": 0.6982811596298439
+}

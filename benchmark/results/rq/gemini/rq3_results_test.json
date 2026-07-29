@@ -1,0 +1,47 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "split": "test",
+  "R_T": 7.0,
+  "R_S": 30.0,
+  "total_events": 2232,
+  "n_campaigns": 197,
+  "n_mal": 96,
+  "n_benign": 101,
+  "scoring": "horizontal confirm taint (vertical shared, excluded; confirm filters its FAs)",
+  "methods": {
+    "Full-History": {
+      "AUPRC": 0.8726023815241918,
+      "Rec@5%FPR": 1.0,
+      "calls": 197,
+      "calls_per_1k": 88.3
+    },
+    "Coreset": {
+      "AUPRC": 0.8664100399767007,
+      "Rec@5%FPR": 1.0,
+      "calls": 197,
+      "calls_per_1k": 88.3
+    },
+    "Periodic": {
+      "AUPRC": 0.750550293254322,
+      "Rec@5%FPR": 1.0,
+      "calls": 132,
+      "calls_per_1k": 59.1,
+      "mal_missed": 32
+    },
+    "ATTP": {
+      "AUPRC": 0.7947646695092676,
+      "Rec@5%FPR": 1.0,
+      "calls": 137,
+      "calls_per_1k": 61.4,
+      "mal_missed": 20
+    }
+  },
+  "vertical_only_ablation": {
+    "TP": 64,
+    "FP": 20,
+    "FN": 32,
+    "TN": 81,
+    "recall": 0.6666666666666666,
+    "FPR": 0.19801980198019803
+  }
+}

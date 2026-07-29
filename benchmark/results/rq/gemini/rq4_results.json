@@ -1,0 +1,44 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "part_a": {
+    "Uninstrumented": {
+      "delta_p95_ms": 0.0,
+      "throughput_pipe": 7000000
+    },
+    "Sender-Signed": {
+      "delta_p95_ms": 0.0299,
+      "throughput_pipe": 33489
+    },
+    "ATTP-Async": {
+      "delta_p95_ms": 0.0583,
+      "throughput_pipe": 17139
+    },
+    "ATTP-SyncSig": {
+      "delta_p95_ms": 0.1403,
+      "throughput_pipe": 7127
+    },
+    "_components": {
+      "sign_us": 28.49,
+      "verify_us": 81.96,
+      "store_us": 1.374
+    },
+    "_verify_lag_attp_async_ms": 0.082,
+    "_live_aiosqlite_p95_ms": {
+      "Sender-Signed": 5.41,
+      "ATTP-Async": 5.2,
+      "ATTP-SyncSig": 5.25
+    }
+  },
+  "part_b": {
+    "median_s": 8.106180429458618,
+    "samples": [
+      7.103467702865601,
+      8.106180429458618
+    ],
+    "scenarios": [
+      "rt003",
+      "rt006"
+    ]
+  },
+  "note": "ΔP95/throughput=本地 compute+storage(网络共模); staleness=真 gemini vertical admit→alert"
+}

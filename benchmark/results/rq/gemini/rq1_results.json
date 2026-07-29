@@ -1,0 +1,44 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "K_PER": 20,
+  "benign_late_frac": 0.6,
+  "schemes": {
+    "AgentTrace": {
+      "fault_recall": 0.0,
+      "conflicting_recall": 0.0,
+      "incomplete_recall": 0.0,
+      "benign_alarm": 0.6000000000000003,
+      "n_conflicting": 100,
+      "n_incomplete": 20,
+      "n_benign": 20
+    },
+    "Sender-Signed": {
+      "fault_recall": 0.3333333333333333,
+      "conflicting_recall": 0.4,
+      "incomplete_recall": 0.0,
+      "benign_alarm": 0.0,
+      "n_conflicting": 100,
+      "n_incomplete": 20,
+      "n_benign": 20
+    },
+    "ATTP": {
+      "fault_recall": 1.0,
+      "conflicting_recall": 1.0,
+      "incomplete_recall": 1.0,
+      "benign_alarm": 0.0,
+      "n_conflicting": 100,
+      "n_incomplete": 20,
+      "n_benign": 20
+    }
+  },
+  "overhead": {
+    "sign_us": 28.78,
+    "verify_us": 108.93,
+    "stored_bytes": {
+      "AgentTrace": 176,
+      "Sender-Signed": 354,
+      "ATTP": 772
+    }
+  },
+  "note": "Fault recall=实测(crypto+detector); benign_alarm=对账建模(late_frac×(1-reconcile_cap))"
+}

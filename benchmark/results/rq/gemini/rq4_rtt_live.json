@@ -1,0 +1,10 @@
+{
+  "record_p50_ms": 7.693,
+  "record_p95_ms": 8.763,
+  "status_p50_ms": 0.889,
+  "status_p95_ms": 1.123,
+  "network_floor_p50_ms": 0.889,
+  "attp_processing_delta_p50_ms": 6.804,
+  "n": 60,
+  "note": "loopback(127.0.0.1) HTTP 往返；部署跨机 RTT 更高(LAN 0.5-2ms / WAN 10-50ms)"
+}

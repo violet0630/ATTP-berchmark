@@ -1,0 +1,26 @@
+{
+  "Full-History": {
+    "calls": 197,
+    "total": 380584,
+    "per_scenario": 4136.782608695652,
+    "per_call": 1931.8984771573605
+  },
+  "Coreset Reader": {
+    "calls": 197,
+    "total": 378521,
+    "per_scenario": 4114.358695652174,
+    "per_call": 1921.4263959390862
+  },
+  "Periodic-Horizontal": {
+    "calls": 132,
+    "total": 255615,
+    "per_scenario": 2778.4239130434785,
+    "per_call": 1936.4772727272727
+  },
+  "ATTP": {
+    "calls": 137,
+    "total": 280621,
+    "per_scenario": 3050.228260869565,
+    "per_call": 2048.3284671532847
+  }
+}
